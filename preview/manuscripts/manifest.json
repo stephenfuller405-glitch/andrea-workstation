@@ -8,14 +8,20 @@
       "number": 1,
       "title": "A Place to Begin",
       "status": "accepted",
-      "publication": "withheld"
+      "publication": "published",
+      "file": "chapter-001.json",
+      "illustrations": 5,
+      "words": 10997
     },
     {
       "id": "chapter-002",
       "number": 2,
       "title": "The Price of Integrity",
       "status": "accepted",
-      "publication": "withheld"
+      "publication": "published",
+      "file": "chapter-002.json",
+      "illustrations": 5,
+      "words": 13385
     }
   ],
   "sample": {
