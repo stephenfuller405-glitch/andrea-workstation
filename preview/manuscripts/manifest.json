@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "title": "The Desert Engineers",
+  "edition": "Manuscript V2",
+  "chapters": [
+    {
+      "id": "chapter-001",
+      "number": 1,
+      "title": "A Place to Begin",
+      "status": "accepted",
+      "publication": "withheld"
+    },
+    {
+      "id": "chapter-002",
+      "number": 2,
+      "title": "The Price of Integrity",
+      "status": "accepted",
+      "publication": "withheld"
+    }
+  ],
+  "sample": {
+    "title": "A moment in the desert",
+    "label": "Reader layout demonstration · Original sample, not manuscript canon",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "The morning light reached across the sandstone in long, quiet bands. Beyond the shelter, the desert seemed to be waking one small detail at a time: a bird testing its voice, the movement of a dry stem in the wind, and the slow retreat of shadow from the rocks."
+      },
+      {
+        "type": "paragraph",
+        "text": "There was something satisfying about a place where a person could hear the ordinary workings of the world. A cup set down on a table. The turning of a page. A tool returned to its proper place. None of these things was especially remarkable, but together they made the shelter feel a little less temporary."
+      },
+      {
+        "type": "break"
+      },
+      {
+        "type": "paragraph",
+        "text": "Outside, the horizon waited. There would be plenty of questions to answer before the day was over, and no shortage of things to repair. For the moment, though, there was time enough to sit with a book and watch the sunlight move."
+      }
+    ]
+  }
+}
