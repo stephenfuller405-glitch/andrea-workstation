@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "checkpoint": {
+    "chapter": 2,
+    "day": 30,
+    "label": "Accepted Chapter Two checkpoint",
+    "source": "DE-REC-002 / Engineering Register v1.4 / Master World State Construction"
+  },
+  "records": [
+    {
+      "id": "PR-001",
+      "title": "Survey and external clearing",
+      "predecessor": "None",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Drainage, access, external clearing assessment"
+    },
+    {
+      "id": "PR-002",
+      "title": "Atmosphere and ventilation",
+      "predecessor": "PR-001",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Suitable atmosphere and reliable ventilation verified"
+    },
+    {
+      "id": "PR-003",
+      "title": "Structure / emergency access",
+      "predecessor": "PR-001",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Qualified structural review and emergency/rescue arrangements"
+    },
+    {
+      "id": "PR-004",
+      "title": "Commission chamber",
+      "predecessor": "PR-002 / PR-003",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Day 17 written assessment; defined space and conditions only"
+    },
+    {
+      "id": "PR-005",
+      "title": "Functional living area",
+      "predecessor": "PR-004",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Day 19 bed/kitchen/study/sanitation; no permanent partitions"
+    },
+    {
+      "id": "PR-006",
+      "title": "Groundwater investigation",
+      "predecessor": "PR-001",
+      "owner": "Andy",
+      "status": "In progress",
+      "progress": null,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Evidence only; access/yield/quality unverified"
+    },
+    {
+      "id": "PR-007",
+      "title": "Andrea voice interface",
+      "predecessor": "None",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Small language model + speaker; exact first line"
+    },
+    {
+      "id": "PR-008",
+      "title": "Tiny growing area",
+      "predecessor": "PR-005",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Day 20 small flower container; no food yield"
+    },
+    {
+      "id": "PR-009",
+      "title": "Mechanical workshop / room",
+      "predecessor": "Milo arrival",
+      "owner": "Andy / Milo",
+      "status": "Future direction",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Dedicated workshop future; clean bench tracked separately PR-014"
+    },
+    {
+      "id": "PR-010",
+      "title": "Two-person occupancy reassessment",
+      "predecessor": "PR-004",
+      "owner": "Andy / Greenhaven specialist",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "Unknown",
+      "evidence": "D27–28 limited approval, ventilation, egress, power, sanitation and emergency plan"
+    },
+    {
+      "id": "PR-011",
+      "title": "Second bed, mattress, bedding and shelf",
+      "predecessor": "PR-010",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "Recovered furniture; supplied fittings; quantity unknown",
+      "evidence": "D27–28 assembled, checked and positioned"
+    },
+    {
+      "id": "PR-012",
+      "title": "Removable changing screen",
+      "predecessor": "PR-010",
+      "owner": "Andy",
+      "status": "Complete",
+      "progress": 100,
+      "laborHours": null,
+      "materials": "Unknown",
+      "evidence": "D27–28 removable privacy screen; circulation clear"
+    },
+    {
+      "id": "PR-013",
+      "title": "Longer bed for Milo",
+      "predecessor": "PR-011",
+      "owner": "Andy / Milo",
+      "status": "Not started",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Measure Milo's required length; preserve egress and bed capacity"
+    },
+    {
+      "id": "PR-014",
+      "title": "Complete clean repair bench",
+      "predecessor": "PR-005",
+      "owner": "Andy / Milo",
+      "status": "In progress",
+      "progress": null,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Safe test arrangements before JOB-001/002"
+    },
+    {
+      "id": "PR-015",
+      "title": "Serviceable tool-tray mounting",
+      "predecessor": "PR-014",
+      "owner": "Milo / Andy",
+      "status": "Not started",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Proposal recorded; check load/clearance before modification"
+    },
+    {
+      "id": "PR-016",
+      "title": "Improved storage and private bedrooms",
+      "predecessor": "PR-010 / survey",
+      "owner": "Andy / Milo",
+      "status": "Future direction",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Qualified survey, utilities and resources before excavation"
+    },
+    {
+      "id": "PR-017",
+      "title": "Andrea operator profiles",
+      "predecessor": "PR-007",
+      "owner": "Andy / Milo",
+      "status": "Future direction",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Chapter Three: user profiles and stored portraits; no camera recognition"
+    },
+    {
+      "id": "PR-018",
+      "title": "Secure ordinary water resupply",
+      "predecessor": "PR-010",
+      "owner": "Andy / Cassandra / Milo",
+      "status": "Not started",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "D30 demand 26 L/day; arrange delivery before depletion"
+    },
+    {
+      "id": "PR-019",
+      "title": "Two-person electrical load model",
+      "predecessor": "PR-010",
+      "owner": "Andy / Milo",
+      "status": "Not started",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "Evaluate loads and peak/backup; no new hardware assumed"
+    },
+    {
+      "id": "PR-020",
+      "title": "Milo tools and shared inventory review",
+      "predecessor": "PR-010",
+      "owner": "Milo / Andy",
+      "status": "Not started",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "List instruments and personal ownership; count food and materials"
+    },
+    {
+      "id": "PR-021",
+      "title": "Diagnose Greenhaven controller",
+      "predecessor": "PR-014",
+      "owner": "Andy / Milo",
+      "status": "Not started",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "JOB-001 customer-owned; safe test; no fee earned"
+    },
+    {
+      "id": "PR-022",
+      "title": "Diagnose Greenhaven pump",
+      "predecessor": "PR-014",
+      "owner": "Andy / Milo",
+      "status": "Not started",
+      "progress": 0,
+      "laborHours": null,
+      "materials": "TBD",
+      "evidence": "JOB-002 customer-owned; safe test; no fee earned"
+    }
+  ]
+}
